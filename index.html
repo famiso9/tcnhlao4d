@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tài chính – Ngân hàng</title>
+<meta name="claude:search" content="Thư viện học tập Tài chính – Ngân hàng bậc cao học: trang chủ dạng bảng điều khiển với các thẻ học phần như Tài chính doanh nghiệp, Dự báo trong tài chính, Định giá doanh nghiệp, M&amp;A, Ngân hàng trung ương và chính sách tiền tệ, Quản trị dòng tiền. Người học tìm học phần theo tên, xem số chương, câu hỏi và tiến độ, rồi vào từng học phần để học kiến thức, tra thuật ngữ, luyện trắc nghiệm và làm đề.">
+<script>
+/* Giữ đường dẫn cũ: trang gốc trước đây là Tài chính doanh nghiệp, nên mọi #... cũ (VD #kien-thuc, #de-thi:A, mã câu) chuyển sang học phần đó. */
+(function(){var h=location.hash;if(h&&h.length>1){location.replace('hoc-phan/tcdn/index.html'+h);}})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/he-thong.css">
+<link rel="stylesheet" href="assets/nen-tang.css">
+</head>
+<body>
+<div id="err"></div>
+<header class="top">
+ <button class="ico" id="menuBtn" type="button" aria-label="Mở menu">☰</button>
+ <a class="brand" href="index.html"><span class="logo" aria-hidden="true">TC</span><span class="bt"><b>TÀI CHÍNH</b> – NGÂN HÀNG</span></a>
+ <form class="gsearch" id="gform" role="search"><input id="gq" type="search" placeholder="Tìm trong toàn bộ học phần: tên môn, chương, thuật ngữ, câu hỏi..." autocomplete="off" aria-label="Tìm trong toàn bộ học phần"></form>
+ <span class="tdo" id="tdo" hidden></span>
+ <button class="ico" id="themeBtn" type="button" aria-label="Đổi giao diện sáng tối" title="Đổi giao diện sáng tối">◐</button>
+</header>
+<div class="shell">
+<aside id="side" aria-label="Điều hướng"><nav class="tabs" id="nav">
+ <div class="grp">Thư viện</div>
+ <a href="index.html" class="on"><span class="ic" data-i="lib" aria-hidden="true"></span>Thư viện học phần</a>
+</nav></aside>
+<div class="scrim" id="scrim"></div>
+<main id="main">
+ <nav class="crumb" aria-label="Đang ở">Thư viện học phần</nav>
+ <div class="hero lhero">
+  <div>
+   <h1>Thư viện học tập</h1>
+   <p>Hệ thống kiến thức, tài liệu và ngân hàng câu hỏi phục vụ học tập các học phần chuyên ngành Tài chính – Ngân hàng.</p>
+  </div>
+  <svg viewBox="0 0 420 240" role="img" aria-label="Sáu ô học phần xếp thành kệ sách, phía trên là đường tăng trưởng">
+   <g id="kesach"></g>
+   <path d="M40 92 L120 70 L190 80 L270 44 L380 22" fill="none" stroke="#5b9dff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+   <circle cx="380" cy="22" r="7" fill="#5b9dff"/>
+   <line x1="30" y1="214" x2="400" y2="214" stroke="currentColor" stroke-opacity=".35"/>
+  </svg>
+ </div>
+ <section id="kqw" hidden><div class="libbar"><h2 id="kqh">Kết quả tìm</h2></div><div id="kq"></div></section>
+ <div class="libbar" id="ds">
+  <h2>Học phần</h2>
+  <div class="libtools">
+   <input type="search" id="tim" placeholder="Tìm học phần theo tên" aria-label="Tìm học phần theo tên">
+  </div>
+ </div>
+ <p class="muted small" id="dem"></p>
+ <div class="lib" id="lib"></div>
+ <noscript><p>Trang cần bật JavaScript để hiện danh sách học phần.</p></noscript>
+</main>
+</div>
+<script>
+window.onerror=function(m,s,l){var e=document.getElementById('err');e.style.display='block';e.textContent='Trang gặp lỗi: '+m+' (dòng '+l+'). Thử tải lại trang.';};
+</script>
+<script src="assets/nen-tang.js" data-goc=""></script>
+<script src="hoc-phan/danh-sach.js"></script>
+<script src="assets/thu-vien.js"></script>
+</body>
+</html>
